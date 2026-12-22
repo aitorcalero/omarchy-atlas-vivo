@@ -1,6 +1,8 @@
 # Atlas Vivo · Omarchy
 
-Follow the sun over the landscape on your screen. Pick the Red Sea at sunset in Madrid and the desktop uses **Red Sea time**, not your computer’s clock.
+**A desktop that follows the sun.** If the sun rises over the Nile Delta while it’s still dark at home, your desktop turns coral. Atlas Vivo follows the landscape on your screen.
+
+[Download the 29-second tour (MP4)](https://github.com/aitorcalero/omarchy-atlas-vivo/releases/download/v1.0.0/Atlas-Vivo-1.0.mp4) · [Release notes](https://github.com/aitorcalero/omarchy-atlas-vivo/releases/tag/v1.0.0) · [MIT code license](LICENSE)
 
 ![Omarchy previews: dawn, morning, midday, sunset and night](docs/day.gif)
 
@@ -71,4 +73,4 @@ To remove the standalone theme: `/usr/bin/python3 setup.py remove-theme`. Remova
 
 ## Test and contribute
 
-Run `bash tools/check.sh` on Omarchy with `jq`. It uses a temporary HOME, checks both components and all locale files, and never enables services. For systemd validation use `systemd-analyze --user verify --instance=15 units/*` (the template requires a numeric interval). Report your Omarchy version, locale and display scale with issues. See [credits and reuse](CREDITS.md). This is a private review build; no release has been tagged.
+Run `bash tools/check.sh` on Omarchy with `jq`. It uses a temporary HOME, checks both components and all locale files, and never enables services. For systemd validation use `systemd-analyze --user verify --instance=15 units/*` (the template requires a numeric interval). Report your Omarchy version, locale and display scale with issues. See [credits and reuse](CREDITS.md). The installer and removal checks use an isolated home directory. Full graphical activation and rollback on a second Omarchy machine have not yet been verified.
