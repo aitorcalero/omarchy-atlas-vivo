@@ -1,0 +1,6 @@
+[Unit]
+Description=Atlas Vivo · sincronizar la luz del paisaje
+ConditionPathExists=%h/.local/share/atlas-aereo/solar.on
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/share/atlas-aereo/mapas.py solar

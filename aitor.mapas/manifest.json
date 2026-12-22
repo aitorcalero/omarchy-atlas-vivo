@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "aitor.mapas", "name": "Atlas a\u00e9reo", "version": "2.0.0", "author": "aitor", "description": "Atlas aéreo · PNOA y NASA", "kinds": ["bar-widget"], "entryPoints": {"barWidget": "Main.qml"}, "barWidget": {"displayName": "Atlas a\u00e9reo", "description": "Mapas y rotaci\u00f3n", "category": "Tools", "allowMultiple": false, "defaultSection": "left"}}

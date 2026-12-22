@@ -1,0 +1,7 @@
+[Unit]
+Description=Atlas aéreo · renovar paisaje NASA
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/share/atlas-aereo/mundo.py
+TimeoutStartSec=120
+Nice=15

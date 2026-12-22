@@ -1,0 +1,9 @@
+[Unit]
+Description=Atlas Vivo · hora local y fundido del fondo
+PartOf=graphical-session.target
+[Service]
+ExecStart=/usr/bin/qs -p %h/.local/share/atlas-aereo/Atlas.qml
+Restart=on-failure
+RestartSec=5
+[Install]
+WantedBy=graphical-session.target

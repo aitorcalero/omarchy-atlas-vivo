@@ -1,0 +1,8 @@
+[Unit]
+Description=Atlas aéreo · paisaje diario
+PartOf=graphical-session.target
+[Timer]
+OnCalendar=*-*-* 11:00:00
+Persistent=true
+[Install]
+WantedBy=graphical-session.target

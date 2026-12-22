@@ -1,0 +1,8 @@
+[Unit]
+Description=Atlas Vivo · reloj solar
+PartOf=graphical-session.target
+[Timer]
+OnCalendar=*-*-* *:00/15:00
+AccuracySec=5s
+[Install]
+WantedBy=graphical-session.target

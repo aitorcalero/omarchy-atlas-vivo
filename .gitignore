@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.lock
+app/lock
+app/tmp*/
+*.attempt
+*.fav
+*.on
+app/paletas/
+app/paleta.txt
+.env*

@@ -1,0 +1,10 @@
+[Unit]
+Description=Atlas aéreo · %i min
+PartOf=graphical-session.target
+[Timer]
+OnActiveSec=%imin
+OnUnitActiveSec=%imin
+AccuracySec=2s
+Unit=atlas-aereo.service
+[Install]
+WantedBy=graphical-session.target
